@@ -1,0 +1,137 @@
+.home {
+    width: 100%;
+    height: 100vh;
+    padding: 5rem 2rem 0 2rem;
+    background-color: gray;
+}
+
+.content-container{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+}
+
+.write-up{
+    width: 50%;
+    height: 100%;
+    /* background-color: red; */
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.image-container{
+    width: 50%;
+    height: 100%;
+    /* background-color: green; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header{
+    width: 100%;
+    text-align: center;
+    padding: 1rem;
+}
+
+.frame{
+    height: 400px;
+    width: 400px;
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.stage-img{
+    width: 500px;
+    height: 500px;
+    border-radius: .5rem;
+     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.festival{
+    width: 100%;
+    height: 80vh;
+    display: flex;
+    justify-content: space-between;
+}
+
+.crazy-write{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 1rem;
+}
+
+.small-slide{
+    width: 20%;
+    height: 100%;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+.slide{
+    width: 100%;
+    height: 10%;
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 2rem;
+}
+
+.song-container{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 6rem 0 2rem 0;
+    margin-top: 3rem;
+    /* background-color: red;  */
+}
+
+
+.song-frame{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+}
+
+
+button{
+    padding: 1rem;
+    border-radius: 1rem;
+     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5);
+     border: none;
+     cursor: pointer;
+     transition: 1s ease;
+     background-color: black;
+     color: white;
+}
+
+button a {
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    color: white;
+    
+}
+
+button:hover{
+    transform: scale(1.2);
+    /* background-color: black; */
+    
+}
+
+/* button a:hover{
+   color: white;
+} */

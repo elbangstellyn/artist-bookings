@@ -1,0 +1,50 @@
+.about {
+    width: 100%;
+    height: 100vh;
+    padding: 5rem 2rem 0 2rem;
+}
+
+.cover-pic{
+    width: 100%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    color: white;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.written{
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 50%;
+}
+
+.icons{
+  width: 15%;
+  display: flex;
+  justify-content: space-around;
+  /* background-color: aqua; */
+  /* align-self: flex-end; */
+  justify-self: flex-end;
+}
+
+.on{
+    cursor: pointer;
+   
+}
+
+/* .on-w:hover{
+    box-shadow: 0 4px 14px rgba(16, 222, 126, 0.5);
+
+}
+
+.on-c:hover{
+    box-shadow: 0 4px 14px rgba(243, 245, 244, 0.5);
+
+} */
